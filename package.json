@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "monaco-editor": "0.57.0",
     "nanoid": "^6.0.2",
     "next": "16.4.6",
