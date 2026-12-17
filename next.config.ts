@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
       // "exports" map no longer resolves. Point it at the same ESM module the editor uses.
       "monaco-editor/esm/vs/editor/editor.api.js": "monaco-editor/editor/editor.api.js",
       // Monaco 0.57.0 vendors DOMPurify 3.4.15 (identical to upstream, affected by GHSA advisories
-      // fixed in 3.4.17). Load the official patched package instead of the vendored copy.
+      // fixed in 3.4.17; now pinned to 3.5.1 for later advisories). Load the official patched package instead of the vendored copy.
       // scripts/verify-monaco-bundle.mjs checks the built chunks for the patched version.
       "./dompurify/dompurify.js": "dompurify",
     },
